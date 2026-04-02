@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python:*)",
+      "Bash(where python3:*)",
+      "Bash(py --version)",
+      "Bash(python -m pip install -r requirements.txt -q)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(py -3 --version)",
+      "Read(//c/Users/22seo/AppData/Local/Programs/**)",
+      "Bash(ls /c/Python*)",
+      "Read(//c/Users/22seo/**)",
+      "Bash(xargs grep:*)",
+      "Bash(c:/Users/22seo/smart-pricing-system/backend/venv/Scripts/pip.exe list:*)",
+      "Bash(c:/Users/22seo/smart-pricing-system/backend/venv/Scripts/python.exe -c \"import pydantic; print\\(pydantic.__version__\\)\")",
+      "Bash(c:/Users/22seo/smart-pricing-system/backend/venv/Scripts/pip.exe install:*)",
+      "Bash(venv/Scripts/python.exe -c ':*)",
+      "Bash(ls c:/Users/22seo/smart-pricing-system/backend/*.db)",
+      "Bash(npm install:*)",
+      "Bash(cmd.exe /c \"tasklist | findstr /i \\\\\"node python\\\\\"\")",
+      "Bash(cmd.exe /c \"tasklist | findstr /i \\\\\"node python uvicorn\\\\\"\")",
+      "Bash(python -c ':*)"
+    ]
+  }
+}
